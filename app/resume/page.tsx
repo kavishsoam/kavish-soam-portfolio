@@ -37,7 +37,7 @@ export default function ResumePage() {
         {pages.map((page) => (
           <Image
             key={page}
-            src={`/resume/page-${page}.png`}
+            src={withBase(`/resume/page-${page}.png`)}
             alt={`Kavish Soam resume, page ${page}`}
             width={1190}
             height={1684}
