@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, Download } from "lucide-react";
 import { profile } from "@/lib/content";
+import { withBase } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -28,7 +29,7 @@ export function Hero() {
               <ArrowUpRight size={16} />
             </Link>
             <a
-              href={profile.resumePath}
+              href={withBase(profile.resumePath)}
               download
               className="inline-flex items-center gap-2 rounded-full border border-cream/30 px-5 py-3 text-sm text-cream"
             >

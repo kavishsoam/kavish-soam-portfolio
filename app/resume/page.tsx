@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Download } from "lucide-react";
 import { profile } from "@/lib/content";
+import { withBase } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Resume",
   description: "Download Kavish Soam’s resume, the March 2026 PDF shared for applications.",
+  alternates: { canonical: "/resume" },
 };
 
 const pages = [1, 2, 3];
@@ -23,7 +25,7 @@ export default function ResumePage() {
           </p>
         </div>
         <a
-          href={profile.resumePath}
+          href={withBase(profile.resumePath)}
           download
           className="inline-flex items-center gap-2 rounded-full bg-forest px-5 py-3 text-sm text-cream"
         >
